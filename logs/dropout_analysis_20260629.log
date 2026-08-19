@@ -1,0 +1,248 @@
+2026-06-29 12:03:33,607 | INFO | ============================================================
+2026-06-29 12:03:33,608 | INFO | Student Dropout Prediction Pipeline
+2026-06-29 12:03:33,609 | INFO | Starting...
+2026-06-29 12:03:33,610 | INFO | ============================================================
+2026-06-29 12:03:33,611 | INFO | Loading student dataset...
+2026-06-29 12:03:33,742 | INFO | Dataset shape: (4424, 37)
+2026-06-29 12:03:33,744 | INFO | Columns: ['Marital status', 'Application mode', 'Application order', 'Course', 'Daytime/evening attendance\t', 'Previous qualification', 'Previous qualification (grade)', 'Nacionality', "Mother's qualification", "Father's qualification", "Mother's occupation", "Father's occupation", 'Admission grade', 'Displaced', 'Educational special needs', 'Debtor', 'Tuition fees up to date', 'Gender', 'Scholarship holder', 'Age at enrollment', 'International', 'Curricular units 1st sem (credited)', 'Curricular units 1st sem (enrolled)', 'Curricular units 1st sem (evaluations)', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 1st sem (without evaluations)', 'Curricular units 2nd sem (credited)', 'Curricular units 2nd sem (enrolled)', 'Curricular units 2nd sem (evaluations)', 'Curricular units 2nd sem (approved)', 'Curricular units 2nd sem (grade)', 'Curricular units 2nd sem (without evaluations)', 'Unemployment rate', 'Inflation rate', 'GDP', 'Target']
+2026-06-29 12:03:33,764 | INFO | Target distribution:
+Target
+Graduate    2209
+Dropout     1421
+Enrolled     794
+Name: count, dtype: int64
+2026-06-29 12:03:33,873 | INFO | Total students: 4,424
+2026-06-29 12:03:33,874 | INFO | Features: 36
+2026-06-29 12:03:33,883 | INFO | Missing values: 0
+2026-06-29 12:03:33,914 | INFO | Duplicate rows: 0
+2026-06-29 12:03:33,919 | INFO | 
+Target Distribution:
+2026-06-29 12:03:33,919 | INFO |   Graduate: 2209 (49.9%)
+2026-06-29 12:03:33,920 | INFO |   Dropout: 1421 (32.1%)
+2026-06-29 12:03:33,921 | INFO |   Enrolled: 794 (17.9%)
+2026-06-29 12:03:33,934 | INFO | Engineering new features...
+2026-06-29 12:03:33,956 | INFO | New features engineered: 6
+2026-06-29 12:03:33,957 | INFO | Total features after engineering: 43
+2026-06-29 12:03:34,058 | INFO | 
+Binary classification dataset: 3,630 students
+2026-06-29 12:03:34,060 | INFO | Dropout: 1,421
+2026-06-29 12:03:34,062 | INFO | Graduate: 2,209
+2026-06-29 12:03:39,461 | ERROR | Pipeline failed: Axes.boxplot() got an unexpected keyword argument 'labels'. Did you mean 'label'?
+2026-06-29 12:04:21,515 | INFO | ============================================================
+2026-06-29 12:04:21,516 | INFO | Student Dropout Prediction Pipeline
+2026-06-29 12:04:21,516 | INFO | Starting...
+2026-06-29 12:04:21,516 | INFO | ============================================================
+2026-06-29 12:04:21,516 | INFO | Loading student dataset...
+2026-06-29 12:04:21,544 | INFO | Dataset shape: (4424, 37)
+2026-06-29 12:04:21,545 | INFO | Columns: ['Marital status', 'Application mode', 'Application order', 'Course', 'Daytime/evening attendance\t', 'Previous qualification', 'Previous qualification (grade)', 'Nacionality', "Mother's qualification", "Father's qualification", "Mother's occupation", "Father's occupation", 'Admission grade', 'Displaced', 'Educational special needs', 'Debtor', 'Tuition fees up to date', 'Gender', 'Scholarship holder', 'Age at enrollment', 'International', 'Curricular units 1st sem (credited)', 'Curricular units 1st sem (enrolled)', 'Curricular units 1st sem (evaluations)', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 1st sem (without evaluations)', 'Curricular units 2nd sem (credited)', 'Curricular units 2nd sem (enrolled)', 'Curricular units 2nd sem (evaluations)', 'Curricular units 2nd sem (approved)', 'Curricular units 2nd sem (grade)', 'Curricular units 2nd sem (without evaluations)', 'Unemployment rate', 'Inflation rate', 'GDP', 'Target']
+2026-06-29 12:04:21,549 | INFO | Target distribution:
+Target
+Graduate    2209
+Dropout     1421
+Enrolled     794
+Name: count, dtype: int64
+2026-06-29 12:04:21,553 | INFO | Total students: 4,424
+2026-06-29 12:04:21,553 | INFO | Features: 36
+2026-06-29 12:04:21,555 | INFO | Missing values: 0
+2026-06-29 12:04:21,562 | INFO | Duplicate rows: 0
+2026-06-29 12:04:21,564 | INFO | 
+Target Distribution:
+2026-06-29 12:04:21,564 | INFO |   Graduate: 2209 (49.9%)
+2026-06-29 12:04:21,565 | INFO |   Dropout: 1421 (32.1%)
+2026-06-29 12:04:21,565 | INFO |   Enrolled: 794 (17.9%)
+2026-06-29 12:04:21,572 | INFO | Engineering new features...
+2026-06-29 12:04:21,576 | INFO | New features engineered: 6
+2026-06-29 12:04:21,576 | INFO | Total features after engineering: 43
+2026-06-29 12:04:21,607 | INFO | 
+Binary classification dataset: 3,630 students
+2026-06-29 12:04:21,608 | INFO | Dropout: 1,421
+2026-06-29 12:04:21,609 | INFO | Graduate: 2,209
+2026-06-29 12:04:22,708 | ERROR | Pipeline failed: Axes.boxplot() got an unexpected keyword argument 'labels'. Did you mean 'label'?
+2026-06-29 12:11:07,427 | INFO | ============================================================
+2026-06-29 12:11:07,428 | INFO | Student Dropout Prediction Pipeline
+2026-06-29 12:11:07,428 | INFO | Starting...
+2026-06-29 12:11:07,429 | INFO | ============================================================
+2026-06-29 12:11:07,429 | INFO | Loading student dataset...
+2026-06-29 12:11:07,486 | INFO | Dataset shape: (4424, 37)
+2026-06-29 12:11:07,487 | INFO | Columns: ['Marital status', 'Application mode', 'Application order', 'Course', 'Daytime/evening attendance\t', 'Previous qualification', 'Previous qualification (grade)', 'Nacionality', "Mother's qualification", "Father's qualification", "Mother's occupation", "Father's occupation", 'Admission grade', 'Displaced', 'Educational special needs', 'Debtor', 'Tuition fees up to date', 'Gender', 'Scholarship holder', 'Age at enrollment', 'International', 'Curricular units 1st sem (credited)', 'Curricular units 1st sem (enrolled)', 'Curricular units 1st sem (evaluations)', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 1st sem (without evaluations)', 'Curricular units 2nd sem (credited)', 'Curricular units 2nd sem (enrolled)', 'Curricular units 2nd sem (evaluations)', 'Curricular units 2nd sem (approved)', 'Curricular units 2nd sem (grade)', 'Curricular units 2nd sem (without evaluations)', 'Unemployment rate', 'Inflation rate', 'GDP', 'Target']
+2026-06-29 12:11:07,495 | INFO | Target distribution:
+Target
+Graduate    2209
+Dropout     1421
+Enrolled     794
+Name: count, dtype: int64
+2026-06-29 12:11:07,507 | INFO | Total students: 4,424
+2026-06-29 12:11:07,508 | INFO | Features: 36
+2026-06-29 12:11:07,517 | INFO | Missing values: 0
+2026-06-29 12:11:07,542 | INFO | Duplicate rows: 0
+2026-06-29 12:11:07,548 | INFO | 
+Target Distribution:
+2026-06-29 12:11:07,549 | INFO |   Graduate: 2209 (49.9%)
+2026-06-29 12:11:07,550 | INFO |   Dropout: 1421 (32.1%)
+2026-06-29 12:11:07,551 | INFO |   Enrolled: 794 (17.9%)
+2026-06-29 12:11:07,565 | INFO | Engineering new features...
+2026-06-29 12:11:07,581 | INFO | New features engineered: 6
+2026-06-29 12:11:07,582 | INFO | Total features after engineering: 43
+2026-06-29 12:11:07,677 | INFO | 
+Binary classification dataset: 3,630 students
+2026-06-29 12:11:07,680 | INFO | Dropout: 1,421
+2026-06-29 12:11:07,683 | INFO | Graduate: 2,209
+2026-06-29 12:11:12,137 | INFO | EDA chart saved: eda_analysis.png
+2026-06-29 12:11:12,141 | INFO | Features used: 41
+2026-06-29 12:11:12,142 | INFO | Class distribution: {1: 2209, 0: 1421}
+2026-06-29 12:11:12,152 | INFO | Applying SMOTE for class balance...
+2026-06-29 12:11:15,810 | INFO | After SMOTE: 3534 samples
+2026-06-29 12:11:15,820 | INFO | Training Logistic Regression...
+2026-06-29 12:11:15,861 | INFO |   Logistic Regression: Accuracy=0.9063, AUC=0.9499
+2026-06-29 12:11:15,862 | INFO | Training Random Forest...
+2026-06-29 12:11:16,349 | INFO |   Random Forest: Accuracy=0.9132, AUC=0.9541
+2026-06-29 12:11:16,350 | INFO | Training Gradient Boosting...
+2026-06-29 12:11:17,867 | INFO |   Gradient Boosting: Accuracy=0.9077, AUC=0.9528
+2026-06-29 12:11:17,867 | INFO | Training XGBoost...
+2026-06-29 12:11:18,006 | INFO |   XGBoost: Accuracy=0.9118, AUC=0.9557
+2026-06-29 12:11:18,006 | INFO | 
+Best Model: Random Forest (91.32% accuracy)
+2026-06-29 12:11:18,576 | INFO | Cross-validating Logistic Regression...
+2026-06-29 12:11:18,577 | INFO | Cross-validating Random Forest...
+2026-06-29 12:11:18,577 | INFO | Cross-validating Gradient Boosting...
+2026-06-29 12:11:18,577 | INFO | Cross-validating XGBoost...
+2026-06-29 12:11:20,656 | INFO | Model chart saved: model_performance.png
+2026-06-29 12:11:20,661 | ERROR | Pipeline failed: probabilities do not sum to 1
+2026-06-29 12:57:12,309 | INFO | ============================================================
+2026-06-29 12:57:12,310 | INFO | Student Dropout Prediction Pipeline
+2026-06-29 12:57:12,310 | INFO | Starting...
+2026-06-29 12:57:12,310 | INFO | ============================================================
+2026-06-29 12:57:12,310 | INFO | Loading student dataset...
+2026-06-29 12:57:12,333 | INFO | Dataset shape: (4424, 37)
+2026-06-29 12:57:12,333 | INFO | Columns: ['Marital status', 'Application mode', 'Application order', 'Course', 'Daytime/evening attendance\t', 'Previous qualification', 'Previous qualification (grade)', 'Nacionality', "Mother's qualification", "Father's qualification", "Mother's occupation", "Father's occupation", 'Admission grade', 'Displaced', 'Educational special needs', 'Debtor', 'Tuition fees up to date', 'Gender', 'Scholarship holder', 'Age at enrollment', 'International', 'Curricular units 1st sem (credited)', 'Curricular units 1st sem (enrolled)', 'Curricular units 1st sem (evaluations)', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 1st sem (without evaluations)', 'Curricular units 2nd sem (credited)', 'Curricular units 2nd sem (enrolled)', 'Curricular units 2nd sem (evaluations)', 'Curricular units 2nd sem (approved)', 'Curricular units 2nd sem (grade)', 'Curricular units 2nd sem (without evaluations)', 'Unemployment rate', 'Inflation rate', 'GDP', 'Target']
+2026-06-29 12:57:12,336 | INFO | Target distribution:
+Target
+Graduate    2209
+Dropout     1421
+Enrolled     794
+Name: count, dtype: int64
+2026-06-29 12:57:12,337 | INFO | 
+── EXPLORATORY DATA ANALYSIS ──
+2026-06-29 12:57:12,337 | INFO | Total students: 4,424
+2026-06-29 12:57:12,337 | INFO | Features: 36
+2026-06-29 12:57:12,339 | INFO | Missing values: 0
+2026-06-29 12:57:12,345 | INFO | Duplicate rows: 0
+2026-06-29 12:57:12,346 | INFO | 
+Target Distribution:
+2026-06-29 12:57:12,346 | INFO |   Graduate: 2209 (49.9%)
+2026-06-29 12:57:12,347 | INFO |   Dropout: 1421 (32.1%)
+2026-06-29 12:57:12,347 | INFO |   Enrolled: 794 (17.9%)
+2026-06-29 12:57:12,347 | INFO | 
+── DATA PREPROCESSING ──
+2026-06-29 12:57:12,350 | INFO | Engineering new features...
+2026-06-29 12:57:12,354 | INFO | New features engineered: 6
+2026-06-29 12:57:12,355 | INFO | Total features after engineering: 43
+2026-06-29 12:57:12,387 | INFO | 
+Binary classification dataset: 3,630 students
+2026-06-29 12:57:12,389 | INFO | Dropout: 1,421
+2026-06-29 12:57:12,390 | INFO | Graduate: 2,209
+2026-06-29 12:57:12,390 | INFO | 
+── GENERATING EDA CHARTS ──
+2026-06-29 12:57:15,183 | INFO | EDA chart saved: eda_analysis.png
+2026-06-29 12:57:15,184 | INFO | 
+── TRAINING ML MODELS ──
+2026-06-29 12:57:15,186 | INFO | Features used: 41
+2026-06-29 12:57:15,187 | INFO | Class distribution: {1: 2209, 0: 1421}
+2026-06-29 12:57:15,191 | INFO | Applying SMOTE for class balance...
+2026-06-29 12:57:17,347 | INFO | After SMOTE: 3534 samples
+2026-06-29 12:57:17,358 | INFO | Training Logistic Regression...
+2026-06-29 12:57:17,400 | INFO |   Logistic Regression: Accuracy=0.9063, AUC=0.9499
+2026-06-29 12:57:17,401 | INFO | Training Random Forest...
+2026-06-29 12:57:17,987 | INFO |   Random Forest: Accuracy=0.9132, AUC=0.9541
+2026-06-29 12:57:17,988 | INFO | Training Gradient Boosting...
+2026-06-29 12:57:19,649 | INFO |   Gradient Boosting: Accuracy=0.9077, AUC=0.9528
+2026-06-29 12:57:19,650 | INFO | Training XGBoost...
+2026-06-29 12:57:19,835 | INFO |   XGBoost: Accuracy=0.9118, AUC=0.9557
+2026-06-29 12:57:19,836 | INFO | 
+Best Model: Random Forest (91.32% accuracy)
+2026-06-29 12:57:19,836 | INFO | 
+── GENERATING MODEL CHARTS ──
+2026-06-29 12:57:20,444 | INFO | Cross-validating Logistic Regression...
+2026-06-29 12:57:20,444 | INFO | Cross-validating Random Forest...
+2026-06-29 12:57:20,444 | INFO | Cross-validating Gradient Boosting...
+2026-06-29 12:57:20,444 | INFO | Cross-validating XGBoost...
+2026-06-29 12:57:22,441 | INFO | Model chart saved: model_performance.png
+2026-06-29 12:57:22,442 | INFO | 
+── NETFLIX CONTENT ANALYSIS ──
+2026-06-29 12:57:22,444 | ERROR | Pipeline failed: probabilities do not sum to 1
+2026-06-29 12:59:07,747 | INFO | ============================================================
+2026-06-29 12:59:07,749 | INFO | Student Dropout Prediction Pipeline
+2026-06-29 12:59:07,749 | INFO | Starting...
+2026-06-29 12:59:07,749 | INFO | ============================================================
+2026-06-29 12:59:07,750 | INFO | Loading student dataset...
+2026-06-29 12:59:07,810 | INFO | Dataset shape: (4424, 37)
+2026-06-29 12:59:07,811 | INFO | Columns: ['Marital status', 'Application mode', 'Application order', 'Course', 'Daytime/evening attendance\t', 'Previous qualification', 'Previous qualification (grade)', 'Nacionality', "Mother's qualification", "Father's qualification", "Mother's occupation", "Father's occupation", 'Admission grade', 'Displaced', 'Educational special needs', 'Debtor', 'Tuition fees up to date', 'Gender', 'Scholarship holder', 'Age at enrollment', 'International', 'Curricular units 1st sem (credited)', 'Curricular units 1st sem (enrolled)', 'Curricular units 1st sem (evaluations)', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 1st sem (without evaluations)', 'Curricular units 2nd sem (credited)', 'Curricular units 2nd sem (enrolled)', 'Curricular units 2nd sem (evaluations)', 'Curricular units 2nd sem (approved)', 'Curricular units 2nd sem (grade)', 'Curricular units 2nd sem (without evaluations)', 'Unemployment rate', 'Inflation rate', 'GDP', 'Target']
+2026-06-29 12:59:07,817 | INFO | Target distribution:
+Target
+Graduate    2209
+Dropout     1421
+Enrolled     794
+Name: count, dtype: int64
+2026-06-29 12:59:07,818 | INFO | 
+── EXPLORATORY DATA ANALYSIS ──
+2026-06-29 12:59:07,819 | INFO | Total students: 4,424
+2026-06-29 12:59:07,820 | INFO | Features: 36
+2026-06-29 12:59:07,826 | INFO | Missing values: 0
+2026-06-29 12:59:07,852 | INFO | Duplicate rows: 0
+2026-06-29 12:59:07,856 | INFO | 
+Target Distribution:
+2026-06-29 12:59:07,856 | INFO |   Graduate: 2209 (49.9%)
+2026-06-29 12:59:07,857 | INFO |   Dropout: 1421 (32.1%)
+2026-06-29 12:59:07,857 | INFO |   Enrolled: 794 (17.9%)
+2026-06-29 12:59:07,857 | INFO | 
+── DATA PREPROCESSING ──
+2026-06-29 12:59:07,861 | INFO | Engineering new features...
+2026-06-29 12:59:07,875 | INFO | New features engineered: 6
+2026-06-29 12:59:07,876 | INFO | Total features after engineering: 43
+2026-06-29 12:59:07,955 | INFO | 
+Binary classification dataset: 3,630 students
+2026-06-29 12:59:07,958 | INFO | Dropout: 1,421
+2026-06-29 12:59:07,960 | INFO | Graduate: 2,209
+2026-06-29 12:59:07,960 | INFO | 
+── GENERATING EDA CHARTS ──
+2026-06-29 12:59:13,970 | INFO | EDA chart saved: eda_analysis.png
+2026-06-29 12:59:13,971 | INFO | 
+── TRAINING ML MODELS ──
+2026-06-29 12:59:13,973 | INFO | Features used: 41
+2026-06-29 12:59:13,973 | INFO | Class distribution: {1: 2209, 0: 1421}
+2026-06-29 12:59:13,977 | INFO | Applying SMOTE for class balance...
+2026-06-29 12:59:15,683 | INFO | After SMOTE: 3534 samples
+2026-06-29 12:59:15,694 | INFO | Training Logistic Regression...
+2026-06-29 12:59:15,732 | INFO |   Logistic Regression: Accuracy=0.9063, AUC=0.9499
+2026-06-29 12:59:15,732 | INFO | Training Random Forest...
+2026-06-29 12:59:16,362 | INFO |   Random Forest: Accuracy=0.9132, AUC=0.9541
+2026-06-29 12:59:16,362 | INFO | Training Gradient Boosting...
+2026-06-29 12:59:18,769 | INFO |   Gradient Boosting: Accuracy=0.9077, AUC=0.9528
+2026-06-29 12:59:18,770 | INFO | Training XGBoost...
+2026-06-29 12:59:19,034 | INFO |   XGBoost: Accuracy=0.9118, AUC=0.9557
+2026-06-29 12:59:19,034 | INFO | 
+Best Model: Random Forest (91.32% accuracy)
+2026-06-29 12:59:19,035 | INFO | 
+── GENERATING MODEL CHARTS ──
+2026-06-29 12:59:19,668 | INFO | Cross-validating Logistic Regression...
+2026-06-29 12:59:19,669 | INFO | Cross-validating Random Forest...
+2026-06-29 12:59:19,669 | INFO | Cross-validating Gradient Boosting...
+2026-06-29 12:59:19,669 | INFO | Cross-validating XGBoost...
+2026-06-29 12:59:22,167 | INFO | Model chart saved: model_performance.png
+2026-06-29 12:59:22,168 | INFO | 
+── NETFLIX CONTENT ANALYSIS ──
+2026-06-29 12:59:23,517 | INFO | Netflix chart saved: netflix_analysis.png
+2026-06-29 12:59:23,518 | INFO | Netflix dataset: 8,807 titles
+2026-06-29 12:59:23,519 | INFO | Movies: 6,264
+2026-06-29 12:59:23,520 | INFO | TV Shows: 2,543
+2026-06-29 12:59:23,520 | INFO | Top genre: Comedy
+2026-06-29 12:59:23,521 | INFO | 
+── SAVING BEST MODEL ──
+2026-06-29 12:59:23,536 | INFO | Model saved: c:\Users\KIIT\Student_Dropout_Prediction\models\best_model.pkl
+2026-06-29 12:59:23,536 | INFO | ============================================================
+2026-06-29 12:59:23,537 | INFO | PIPELINE COMPLETED!
+2026-06-29 12:59:23,537 | INFO | Best Model: Random Forest
+2026-06-29 12:59:23,537 | INFO | Best Accuracy: 91.32%
+2026-06-29 12:59:23,537 | INFO | Best AUC: 0.9541
+2026-06-29 12:59:23,538 | INFO | Charts: c:\Users\KIIT\Student_Dropout_Prediction\charts
+2026-06-29 12:59:23,538 | INFO | ============================================================

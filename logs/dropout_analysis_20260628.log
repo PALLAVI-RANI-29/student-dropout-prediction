@@ -1,0 +1,30 @@
+2026-06-28 22:45:34,617 | INFO | ============================================================
+2026-06-28 22:45:34,617 | INFO | Student Dropout Prediction Pipeline
+2026-06-28 22:45:34,617 | INFO | Starting...
+2026-06-28 22:45:34,617 | INFO | ============================================================
+2026-06-28 22:45:34,617 | INFO | Loading student dataset...
+2026-06-28 22:45:34,645 | INFO | Dataset shape: (4424, 37)
+2026-06-28 22:45:34,646 | INFO | Columns: ['Marital status', 'Application mode', 'Application order', 'Course', 'Daytime/evening attendance\t', 'Previous qualification', 'Previous qualification (grade)', 'Nacionality', "Mother's qualification", "Father's qualification", "Mother's occupation", "Father's occupation", 'Admission grade', 'Displaced', 'Educational special needs', 'Debtor', 'Tuition fees up to date', 'Gender', 'Scholarship holder', 'Age at enrollment', 'International', 'Curricular units 1st sem (credited)', 'Curricular units 1st sem (enrolled)', 'Curricular units 1st sem (evaluations)', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 1st sem (without evaluations)', 'Curricular units 2nd sem (credited)', 'Curricular units 2nd sem (enrolled)', 'Curricular units 2nd sem (evaluations)', 'Curricular units 2nd sem (approved)', 'Curricular units 2nd sem (grade)', 'Curricular units 2nd sem (without evaluations)', 'Unemployment rate', 'Inflation rate', 'GDP', 'Target']
+2026-06-28 22:45:34,662 | INFO | Target distribution:
+Target
+Graduate    2209
+Dropout     1421
+Enrolled     794
+Name: count, dtype: int64
+2026-06-28 22:45:34,724 | INFO | Total students: 4,424
+2026-06-28 22:45:34,725 | INFO | Features: 36
+2026-06-28 22:45:34,726 | INFO | Missing values: 0
+2026-06-28 22:45:34,736 | INFO | Duplicate rows: 0
+2026-06-28 22:45:34,737 | INFO | 
+Target Distribution:
+2026-06-28 22:45:34,738 | INFO |   Graduate: 2209 (49.9%)
+2026-06-28 22:45:34,738 | INFO |   Dropout: 1421 (32.1%)
+2026-06-28 22:45:34,738 | INFO |   Enrolled: 794 (17.9%)
+2026-06-28 22:45:34,741 | INFO | Engineering new features...
+2026-06-28 22:45:34,744 | INFO | New features engineered: 6
+2026-06-28 22:45:34,744 | INFO | Total features after engineering: 43
+2026-06-28 22:45:34,773 | INFO | 
+Binary classification dataset: 3,630 students
+2026-06-28 22:45:34,774 | INFO | Dropout: 1,421
+2026-06-28 22:45:34,775 | INFO | Graduate: 2,209
+2026-06-28 22:45:35,705 | ERROR | Pipeline failed: Axes.boxplot() got an unexpected keyword argument 'labels'. Did you mean 'label'?
